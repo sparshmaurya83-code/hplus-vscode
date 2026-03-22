@@ -1,25 +1,34 @@
 {
-  "name": "hplus",
-  "displayName": "",
-  "description": " A very simple and fast programming language",
-  "version": "0.0.1",
+  "name": "hplus-language-support",
+  "displayName": "H+ Language Support",
+  "description": "Syntax highlighting + beautiful icon for H+ (Hyper+) • Made with ❤️ by Sparsh",
+  "version": "0.0.4",
+  "publisher": "sparshmaurya83",
+  "icon": "icon.jpg",
   "engines": {
-    "vscode": "^1.110.0"
+    "vscode": "^1.85.0"
   },
-  "categories": [
-    "Programming Languages"
-  ],
+  "categories": ["Programming Languages"],
+  "keywords": ["hplus", "hyper+", "syntax", "highlighting"],
   "contributes": {
-    "languages": [{
-      "id": "hplus",
-      "aliases": ["Hyper+", "hplus"],
-      "extensions": [".h+"],
-      "configuration": "./language-configuration.json"
-    }],
-    "grammars": [{
-      "language": "hplus",
-      "scopeName": "source.hplus",
-      "path": "./syntaxes/hplus.tmLanguage.json"
-    }]
+    "languages": [
+      {
+        "id": "hplus",
+        "aliases": ["H+", "Hyper+"],
+        "extensions": [".hplus", ".h+"],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "icon.jpg",
+          "dark": "icon.jpg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "hplus",
+        "scopeName": "source.hplus",
+        "path": "./syntaxes/hplus.tmLanguage.json"
+      }
+    ]
   }
 }
